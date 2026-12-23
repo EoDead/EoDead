@@ -32,6 +32,8 @@ Repo     github.com/EoDead
 - [Скачать приложение](https://github.com/EoDead/mynotes-updates/releases)
 - [Посмотреть изменения обновлений](https://github.com/EoDead/release-notes/blob/main/release-notes.json)
 
+ApexOblivion 1.6.0 — пространство, где границы между заметками, диаграммами, графами и проектами размываются.
+
 ### Aeoncore `v0.1.0`
 Персональный ассистент с локальным LLM. Две персоны (Echo, Aeon), голос, слух, память, настроение, управление окнами Windows, медиа, ввод текста через LLM tool-calls.
 
